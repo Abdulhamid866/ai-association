@@ -10,9 +10,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="author" content="AI ASSOCIATION">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='32' y='43' font-family='Inter,Helvetica,Arial,sans-serif' font-size='27' font-weight='600' fill='%23e1a345' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI ASSOCIATION">
@@ -114,99 +112,99 @@
       </ul>
     </nav>
   </div>
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
 </header>
 
 <main id="main">
 <div id="top"></div>
 
 <section class="wrap hero">
-  <div class="hero-head">
-    <p class="eyebrow">Community · Starting here · General AI · Superintelligence</p>
-    <h1>The people building toward AGI and ASI, together.</h1>
-  </div>
+  <p class="eyebrow">Community · Starting here · General AI · Superintelligence</p>
+  <h1 class="hero-title">The people building toward <span class="accent">AGI and ASI</span>, together.</h1>
+
   <div class="hero-copy">
     <p class="lead">AI ASSOCIATION is a community, a training ground and a product studio for the next stage of intelligence. We start with the people.</p>
-    <p class="hero-actions">
-      <a class="btn" href="https://tally.so/r/vXAjVv" target="_blank" rel="noopener">Join AI ASSOCIATION</a>
+
+    <ol class="hero-index">
+      <li><span class="idx">01</span><span class="idx-name">Community</span><span class="idx-stage">Starting here</span></li>
+      <li><span class="idx">02</span><span class="idx-name">Training</span><span class="idx-stage">Next</span></li>
+      <li><span class="idx">03</span><span class="idx-name">Product</span><span class="idx-stage">Then</span></li>
+    </ol>
+
+    <div class="hero-cta">
+      <a class="btn" href="https://tally.so/r/vXAjVv" target="_blank" rel="noopener">Join AI ASSOCIATION <span aria-hidden="true">→</span></a>
       <a class="btn btn--ghost" href="https://www.linkedin.com/company/associationartificialai/" target="_blank" rel="noopener">Follow on LinkedIn</a>
-    </p>
-  </div>
-  <div class="brand-card">
-    <img src="logo-wordmark.png" alt="" width="1427" height="82">
-    <p class="brand-line">Community · Training · Product</p>
+    </div>
   </div>
 </section>
 
 <section class="wrap section" id="services">
   <div class="section-head">
-    <h2>Find what you need.</h2>
-    <p class="eyebrow">Services · Community, training, product</p>
+    <h2><span class="num">01</span>Find what you need.</h2>
+    <p class="eyebrow">Services</p>
   </div>
 
-  <div class="grid grid-3">
-    <article class="card">
-      <div class="art"><small>Community</small><span class="big">WhatsApp</span><small>Daily conversation</small></div>
-      <h3>WhatsApp community</h3>
-      <p>Daily conversation and quick help from people building in AI.</p>
-      <p class="eyebrow">Community · Starting here</p>
-    </article>
-
-    <article class="card">
-      <div class="art"><small>Community</small><span class="big">LinkedIn</span><small>Essays and updates</small></div>
-      <h3>LinkedIn updates</h3>
-      <p>Essays, updates and announcements on general AI.</p>
-      <p class="eyebrow">Community · Starting here</p>
-    </article>
-
-    <article class="card">
-      <div class="art"><small>Community</small><span class="big">Research</span><small>Ideas, questioned</small></div>
-      <h3>Research discussions</h3>
-      <p>Ideas on AGI and superintelligence, shared and questioned with evidence.</p>
-      <p class="eyebrow">Community · Starting here</p>
-    </article>
-  </div>
-
-  <div class="grid grid-2 grid--follow">
-    <article class="card">
-      <div class="art"><small>Training</small><span class="big">Learning paths</span><small>Mathematics and practice</small></div>
-      <h3>Learning paths</h3>
-      <p>Structured learning grounded in mathematics and real engineering practice.</p>
-      <p class="eyebrow">Training · Next</p>
-    </article>
-
-    <article class="card">
-      <div class="art"><small>Product</small><span class="big">Products</span><small>Built by the community</small></div>
-      <h3>Community products</h3>
-      <p>Tools and systems built by the community, for the community.</p>
-      <p class="eyebrow">Product · Then</p>
-    </article>
-  </div>
+  <ul class="rows">
+    <li class="row" data-reveal>
+      <span class="row-label">Community · Starting here</span>
+      <div class="row-main">
+        <h3>WhatsApp community</h3>
+        <p>Daily conversation and quick help from people building in AI.</p>
+      </div>
+    </li>
+    <li class="row" data-reveal>
+      <span class="row-label">Community · Starting here</span>
+      <div class="row-main">
+        <h3>LinkedIn updates</h3>
+        <p>Essays, updates and announcements on general AI.</p>
+      </div>
+    </li>
+    <li class="row" data-reveal>
+      <span class="row-label">Community · Starting here</span>
+      <div class="row-main">
+        <h3>Research discussions</h3>
+        <p>Ideas on AGI and superintelligence, shared and questioned with evidence.</p>
+      </div>
+    </li>
+    <li class="row" data-reveal>
+      <span class="row-label">Training · Next</span>
+      <div class="row-main">
+        <h3>Learning paths</h3>
+        <p>Structured learning grounded in mathematics and real engineering practice.</p>
+      </div>
+    </li>
+    <li class="row" data-reveal>
+      <span class="row-label">Product · Then</span>
+      <div class="row-main">
+        <h3>Community products</h3>
+        <p>Tools and systems built by the community, for the community.</p>
+      </div>
+    </li>
+  </ul>
 </section>
 
 <section class="wrap section" id="pillars">
   <div class="section-head">
-    <h2>Community, then training, then product.</h2>
+    <h2><span class="num">02</span>Community, then training, then product.</h2>
     <p class="eyebrow">Three pillars</p>
   </div>
 
-  <div class="grid grid-3">
-    <article class="card">
-      <div class="art"><small>01 · Starting here</small><span class="big">Community</span><small>Ideas, questions, progress</small></div>
-      <h3>01 · Community</h3>
+  <div class="pillars">
+    <article class="pillar" data-reveal>
+      <p class="pillar-num">01</p>
+      <h3>Community</h3>
       <p>A place for engineers, researchers and builders to share ideas, questions and progress on general AI.</p>
       <p class="eyebrow">Starting here</p>
     </article>
-
-    <article class="card">
-      <div class="art"><small>02 · Next</small><span class="big">Training</span><small>Mathematics and practice</small></div>
-      <h3>02 · Training</h3>
+    <article class="pillar" data-reveal>
+      <p class="pillar-num">02</p>
+      <h3>Training</h3>
       <p>Structured, evidence-based learning paths grounded in mathematics and real engineering practice.</p>
       <p class="eyebrow">Next</p>
     </article>
-
-    <article class="card">
-      <div class="art"><small>03 · Then</small><span class="big">Product</span><small>Tools for the community</small></div>
-      <h3>03 · Product</h3>
+    <article class="pillar" data-reveal>
+      <p class="pillar-num">03</p>
+      <h3>Product</h3>
       <p>Tools and systems built by the community, for the community.</p>
       <p class="eyebrow">Then</p>
     </article>
@@ -215,41 +213,44 @@
 
 <section class="wrap section" id="community">
   <div class="section-head">
-    <h2>Two doors in. Pick yours.</h2>
+    <h2><span class="num">03</span>Two doors in. Pick yours.</h2>
     <p class="eyebrow">Community</p>
-    <p class="lead">Talk daily on WhatsApp. Follow the longer thinking on LinkedIn. Both are open to anyone serious about intelligence.</p>
   </div>
 
-  <div class="grid grid-2">
-    <article class="card">
-      <div class="art"><small>Community</small><span class="big">WhatsApp</span><small>Daily conversation</small></div>
+  <p class="lead section-lead">Talk daily on WhatsApp. Follow the longer thinking on LinkedIn. Both are open to anyone serious about intelligence.</p>
+
+  <div class="doors">
+    <a class="door" href="https://wa.me/message/SHBAZ6SMZOWVC1" target="_blank" rel="noopener" data-reveal>
+      <p class="eyebrow">WhatsApp</p>
       <h3>Daily conversation</h3>
       <p>Daily conversation and quick help.</p>
-      <p class="card-link"><a href="https://wa.me/message/SHBAZ6SMZOWVC1" target="_blank" rel="noopener">Join on WhatsApp<span aria-hidden="true"> →</span></a></p>
-    </article>
-
-    <article class="card">
-      <div class="art"><small>Community</small><span class="big">LinkedIn</span><small>Essays and updates</small></div>
+      <span class="door-cta">Join on WhatsApp <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="door" href="https://www.linkedin.com/company/associationartificialai/" target="_blank" rel="noopener" data-reveal>
+      <p class="eyebrow">LinkedIn</p>
       <h3>Essays and updates</h3>
       <p>Essays, updates and announcements.</p>
-      <p class="card-link"><a href="https://www.linkedin.com/company/associationartificialai/" target="_blank" rel="noopener">Follow on LinkedIn<span aria-hidden="true"> →</span></a></p>
-    </article>
+      <span class="door-cta">Follow on LinkedIn <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </section>
 
 <section class="wrap section" id="focus">
-  <div class="panel">
+  <div class="section-head">
+    <h2><span class="num">04</span>AGI → ASI</h2>
     <p class="eyebrow">Our focus</p>
-    <h2>AGI → ASI</h2>
+  </div>
+
+  <div class="statement" data-reveal>
     <p class="lead">We study and build toward general intelligence, and the superintelligence that may follow, with rigor, evidence and care.</p>
+  </div>
 
-    <hr class="rule">
-
+  <div class="cta-band">
     <h3>Be here at the beginning.</h3>
-    <p class="hero-actions">
-      <a class="btn" href="https://tally.so/r/vXAjVv" target="_blank" rel="noopener">Join AI ASSOCIATION</a>
+    <div class="hero-cta">
+      <a class="btn" href="https://tally.so/r/vXAjVv" target="_blank" rel="noopener">Join AI ASSOCIATION <span aria-hidden="true">→</span></a>
       <a class="btn btn--ghost" href="https://www.linkedin.com/company/associationartificialai/" target="_blank" rel="noopener">Follow on LinkedIn</a>
-    </p>
+    </div>
   </div>
 </section>
 </main>
@@ -261,12 +262,31 @@
 </footer>
 
 <script>
+  document.documentElement.classList.add('js');
+
   var header = document.querySelector('.site-header');
-  var onScroll = function () {
+  var bar = document.getElementById('progress');
+
+  function onScroll() {
     header.classList.toggle('is-stuck', window.scrollY > 8);
-  };
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+    bar.style.transform = 'scaleX(' + pct + ')';
+  }
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
   onScroll();
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    document.querySelectorAll('[data-reveal]').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('[data-reveal]').forEach(function (el) { el.classList.add('is-in'); });
+  }
 </script>
 </body>
 </html>
